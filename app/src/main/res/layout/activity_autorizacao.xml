@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F1F4"
+    tools:context=".AutorizacaoActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarAutorizacao"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#673AB7"
+        app:title="Autorizar visitante"
+        app:titleTextColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Nome -->
+
+    <LinearLayout
+        android:id="@+id/layoutNome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/toolbarAutorizacao"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_pessoa"/>
+
+        <EditText
+            android:id="@+id/editNome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="Nome completo"/>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/linhaNome"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#BDBDBD"
+        app:layout_constraintTop_toBottomOf="@id/layoutNome"
+        app:layout_constraintStart_toStartOf="@id/layoutNome"
+        app:layout_constraintEnd_toEndOf="@id/layoutNome"/>
+
+
+    <LinearLayout
+        android:id="@+id/layoutDocumento"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/linhaNome"
+        app:layout_constraintStart_toStartOf="@id/layoutNome"
+        app:layout_constraintEnd_toEndOf="@id/layoutNome">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_cartao"/>
+
+        <EditText
+            android:id="@+id/editDocumento"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="Documento / CPF"/>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/linhaDocumento"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#BDBDBD"
+        app:layout_constraintTop_toBottomOf="@id/layoutDocumento"
+        app:layout_constraintStart_toStartOf="@id/layoutDocumento"
+        app:layout_constraintEnd_toEndOf="@id/layoutDocumento"/>
+
+
+    <LinearLayout
+        android:id="@+id/layoutApartamento"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/linhaDocumento"
+        app:layout_constraintStart_toStartOf="@id/layoutNome"
+        app:layout_constraintEnd_toEndOf="@id/layoutNome">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_bloco"/>
+
+        <EditText
+            android:id="@+id/editApartamento"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="Apartamento"/>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/linhaApartamento"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#BDBDBD"
+        app:layout_constraintTop_toBottomOf="@id/layoutApartamento"
+        app:layout_constraintStart_toStartOf="@id/layoutApartamento"
+        app:layout_constraintEnd_toEndOf="@id/layoutApartamento"/>
+
+    <EditText
+        android:id="@+id/editData"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@null"
+        android:hint="Selecione a data"
+        android:drawableEnd="@drawable/ic_calendario"
+        android:focusable="false"
+        android:clickable="true"
+        app:layout_constraintTop_toBottomOf="@id/linhaApartamento"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#BDBDBD"
+        app:layout_constraintTop_toBottomOf="@id/editData"
+        app:layout_constraintStart_toStartOf="@id/editData"
+        app:layout_constraintEnd_toEndOf="@id/editData"/>
+
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:text="Salvar Autorização"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:background="@drawable/bg_botao_prestacao"
+        app:layout_constraintTop_toBottomOf="@id/editData"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

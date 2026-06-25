@@ -24,5 +24,55 @@ class HomeActivity : AppCompatActivity() {
             var intent = Intent(this, BoletoActivity::class.java)
             startActivity(intent)
         }
+
+
+        var btnReserva = findViewById<Button>(R.id.btnReserva)
+        btnReserva.setOnClickListener {
+            var intent = Intent(this, ReservaActivity::class.java)
+            startActivity(intent)
+        }
+
+        val btnMural = findViewById<Button>(R.id.btnMural)
+
+        btnMural.setOnClickListener {
+
+            val intent = Intent(this, MuralActivity::class.java)
+            startActivity(intent)
+
+        }
+
+        val btnContato = findViewById<Button>(R.id.btnContatos)
+
+        btnContato.setOnClickListener {
+            val intent = Intent(this, ContatoActivity::class.java)
+            startActivity(intent)
+        }
+
+        val btnPrestacao = findViewById<Button>(R.id.btnPrestacao)
+
+        btnPrestacao.setOnClickListener {
+
+            val intent = Intent(this, PrestacaoActivity::class.java)
+            startActivity(intent)
+
+        }
+
+        val btnMudanca = findViewById<Button>(R.id.btnMudanca)
+
+        btnMudanca.setOnClickListener {
+
+            val intent = Intent(this, MudancaActivity::class.java)
+            startActivity(intent)
+
+        }
+
+        val btnAutorizacao = findViewById<Button>(R.id.btnAutorizacao)
+
+        btnAutorizacao.setOnClickListener {
+
+            val intent = Intent(this, AutorizacaoActivity::class.java)
+            startActivity(intent)
+
+        }
     }
 }
